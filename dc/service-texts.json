@@ -1,0 +1,62 @@
+{
+ "services": [
+  {
+   "id": 17,
+   "msgAr": "نوع المكان (فيلا، محل، مكتب):\nالمساحة والمدينة:\nالنمط والألوان المفضلة:\nالميزانية التقريبية:\nوأرفق المخطط أو صور المكان.",
+   "descAr": "المميزات:\n• 6 صور لفكرتين مختلفتين\n• مخطط الديكور مشمول\n• تعديلان مجاناً\n• تسليم الصور بملف PDF\n• الدفع: 50% مقدماً والباقي عند اعتماد التصميم\n• تعديل إضافي أو مخطط تفصيلي: بتكلفة إضافية",
+   "msgEn": "Type of space (villa, shop, office):\nArea and city:\nPreferred style and colors:\nApproximate budget:\nAttach a plan or photos of the space.",
+   "descEn": "Features:\n• 6 images for two different ideas\n• Decor plan included\n• 2 free revisions\n• Images delivered as a PDF\n• Payment: 50% upfront, the rest on design approval\n• Extra revisions or detailed plans: extra cost"
+  },
+  {
+   "id": 28,
+   "msgAr": "نوع المكان:\nالمساحة والمدينة:\nالنمط والألوان المفضلة:\nوأرفق صور المكان.",
+   "descAr": "المميزات:\n• صورتان لفكرة واحدة\n• تعديل واحد مجاناً\n• بدون مخططات\n• تسليم الصور بملف PDF\n• الدفع كاملاً مقدماً\n• تعديل إضافي أو مخطط: بتكلفة إضافية",
+   "msgEn": "Type of space:\nArea and city:\nPreferred style and colors:\nAttach photos of the space.",
+   "descEn": "Features:\n• 2 images for one idea\n• 1 free revision\n• No plans included\n• Images delivered as a PDF\n• Full payment upfront\n• Extra revisions or plans: extra cost"
+  },
+  {
+   "id": 18,
+   "msgAr": "نوع المشروع (فيلا، محل، مطعم):\nالمساحة وعدد الأدوار:\nالمدينة:\nالمخططات المطلوبة (معماري، كهرباء، تكييف، دفاع مدني):\nوأرفق أي مخطط موجود.",
+   "descAr": "المميزات:\n• مخططات معمارية وكهرباء وتكييف ودفاع مدني\n• جداول الأحمال الكهربائية والكميات\n• مخططات فقط، بدون تراخيص أو اعتماد الدفاع المدني\n• السعر النهائي حسب المساحة وعدد المخططات",
+   "msgEn": "Project type (villa, shop, restaurant):\nArea and number of floors:\nCity:\nDrawings needed (architectural, electrical, HVAC, fire safety):\nAttach any existing plan.",
+   "descEn": "Features:\n• Architectural, electrical, HVAC and fire safety drawings\n• Electrical load schedules and quantities\n• Drawings only, no licensing or Civil Defense approval\n• Final price depends on area and number of drawings"
+  },
+  {
+   "id": 26,
+   "msgAr": "رابط الفكرة أو صورتها:\nعدد اللقطات المطلوبة:\nالزوايا التي تهمك (أمامية، جانبية، قريبة):",
+   "descAr": "المميزات:\n• زوايا جديدة لنفس التصميم\n• فيديو قصير 5 ثوانٍ\n• التسليم خلال 24 إلى 48 ساعة بملف PDF\n• بدون تعديل على التصميم\n• الدفع كاملاً مقدماً\n• صور بالذكاء الاصطناعي، وقد تختلف قليلاً عن الواقع",
+   "msgEn": "Link or photo of the idea:\nNumber of shots needed:\nAngles you care about (front, side, close-up):",
+   "descEn": "Features:\n• New angles of the same design\n• Short 5-second video\n• Delivered as a PDF within 24 to 48 hours\n• No changes to the design\n• Full payment upfront\n• AI images, may differ slightly from reality"
+  },
+  {
+   "id": 30,
+   "msgAr": "المطلوب (تنفيذ أو إشراف):\nنوع المشروع والمدينة:\nالمساحة:\nالميزانية وموعد البدء:\nوأرفق المخطط أو الصور.",
+   "descAr": "المميزات:\n• ترشيح مقاول أو مشرف يناسب مشروعك\n• في أنحاء السعودية\n• السعر والاتفاق والتنفيذ بينك وبينه مباشرة",
+   "msgEn": "What you need (execution or supervision):\nProject type and city:\nArea:\nBudget and start date:\nAttach a plan or photos.",
+   "descEn": "Features:\n• We suggest a contractor or supervisor that fits your project\n• Across Saudi Arabia\n• Price, agreement and execution are directly between you and them"
+  },
+  {
+   "id": 23,
+   "msgAr": "موضوع الاستشارة (توزيع، ألوان، مواد، تنفيذ):\nنوع المكان والمساحة:\nأهم سؤال عندك:\nالوقت المناسب لك:\nوأرفق صوراً أو مخططاً.",
+   "descAr": "المميزات:\n• اجتماع أونلاين لمدة ساعة\n• مع مصمم بخبرة تزيد عن 20 سنة\n• اقتراحات عملية للتوزيع والألوان والمواد\n• لا تشمل صوراً أو مخططات",
+   "msgEn": "Topic (layout, colors, materials, execution):\nType of space and area:\nYour main question:\nTime that suits you:\nAttach photos or a plan.",
+   "descEn": "Features:\n• One-hour online meeting\n• With a designer of more than 20 years of experience\n• Practical advice on layout, colors and materials\n• Images and plans are not included"
+  },
+  {
+   "id": 19,
+   "msgAr": "اسم المشروع (عربي وإنجليزي):\nنشاطه وعملاؤه:\nالألوان التي تحبها والتي لا تحبها:\nشعارات أعجبتك:\nالمطلوب (شعار فقط أو هوية كاملة):",
+   "descAr": "المميزات:\n• تصميم شعار وهوية بصرية لمشروعك\n• الألوان والخطوط المعتمدة\n• نماذج على بطاقة العمل واللوحة\n• ملفات جاهزة للطباعة والسوشيال",
+   "msgEn": "Business name (Arabic and English):\nActivity and customers:\nColors you like and dislike:\nLogos you like:\nNeeded (logo only or full identity):",
+   "descEn": "Features:\n• Logo and visual identity for your business\n• Approved colors and fonts\n• Mockups on a business card and sign\n• Files ready for print and social media"
+  },
+  {
+   "id": 22,
+   "msgAr": "المطلوب (موقع، متجر، تطبيق):\nنشاطك:\nأهم الصفحات أو الميزات:\nمواقع أعجبتك:\nالميزانية وموعد الإطلاق:",
+   "descAr": "المميزات:\n• السعر المعروض بداية لموقع بسيط\n• التطبيق يُسعّر لحاله حسب الميزات\n• عربي وإنجليزي ويناسب الجوال\n• لوحة تحكم لتعديل المحتوى بنفسك",
+   "msgEn": "What you need (website, store, app):\nYour business:\nMain pages or features:\nWebsites you like:\nBudget and launch date:",
+   "descEn": "Features:\n• The price shown is the start for a simple website\n• Apps are priced separately by features\n• Arabic and English, mobile friendly\n• Control panel to edit content yourself"
+  }
+ ],
+ "thanksAr": "وصلنا طلبك، شكراً لك. سنتواصل معك خلال 24 ساعة بالسعر وموعد التسليم.",
+ "thanksEn": "We received your request, thank you. We will contact you within 24 hours with the price and delivery date."
+}
